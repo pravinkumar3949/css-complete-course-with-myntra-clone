@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice set 7</title>
+    <style>
+        .progress-container{
+        width: 200px;
+        height: 8px;
+        background-color: bisque;
+        border: 2px solid black;
+        border-radius: 20px;
+        position: relative;
+        left: 38px;
+          }
+        .progress-baar{
+            height: 100%;
+            border-radius: 20px;
+            background-color: blueviolet;
+            animation: fillBar 2s normal;
+        }
+        @keyframes fillBar{
+            0%{width: 0%;}
+            50%{width: 50%;}
+            90%{width: 90%;}
+            95%{width: 70%;}
+            100%{width: 100%;}
+            
+        }
+  
+    </style>
+
+</head>
+<body>
+    <div class="progress-container"><div class="progress-baar"></div>
+</div>
+    
+</body>
+</html>

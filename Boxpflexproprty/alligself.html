@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex box</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        #dolor{
+            color: rgb(47, 56, 107);
+            text-align: center;
+
+        }
+        #container{
+            width: 600px;
+            height: 600px;
+            background-color: azure;
+            border: 5px solid black;
+            margin: 5px;
+            padding: 5px;
+             display: flex;
+             flex-direction: row;
+             justify-content: center;
+             flex-wrap: wrap;
+             align-items: start;
+
+           
+        }
+        .box{
+            width: 70px;
+            height: 70px;
+            margin: 5px;
+            border: 5px solid black;
+           
+            
+        }
+        #box1{
+           background-color: aquamarine;
+
+        }
+         #box2{
+            background-color: rgb(127, 133, 255);
+            align-self: center;
+        }
+         #box3{
+            background-color: rgb(127, 255, 153);
+            align-self: flex-end;
+        }
+         #box4{
+           background-color: rgb(255, 127, 133); 
+        }
+    </style>
+</head>
+<body>
+    <h1 id="dolor">This is Flax Container</h1>
+    <div id="container">
+        <div id="box1" class="box">box1</div>
+        <div id="box2" class="box">box2</div>
+        <div id="box3" class="box">box3</div>
+        <div id="box4" class="box">box4</div>
+    </div>
+</body>
+</html>

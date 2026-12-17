@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        .box{
+            width: 50px;
+            height: 50px;
+            background-color: rgb(127, 153, 154);
+            border: 2px solid black;
+            position:relative ;
+            top: 10px;
+            left: 10px;
+            animation-name:Kudfan;
+            animation-duration: 2s;
+            animation-timing-function: ease-in-out;
+            animation-delay: 1s;
+            animation-iteration-count:infinite ;
+            animation-direction:alternate-reverse;
+
+        }
+        #box2{
+             width: 50px;
+            height: 50px;
+            background-color: rgb(160, 95, 114);
+            border: 2px solid rgb(0, 0, 0);
+            position:relative ;
+            top: 10px;
+            left: 10px;
+            animation-name:CharoTarf ;
+            animation-duration: 2s;
+            animation-timing-function: ease-in-out;
+            animation-delay: 1s;
+            animation-iteration-count:infinite ;
+            animation-direction:alternate-reverse;
+        }
+        @keyframes Kudfan {
+            from{ left: 10px;}
+            to{left:200px;}
+            
+        }
+        @keyframes CharoTarf {
+            0%{left: 10px;}
+            50%{left: 50px;}
+            60%{left: 160px;}
+            100%{left: 200px;}
+            
+        }
+
+
+        
+    </style>
+</head>
+<body>
+    <div class="box">Box</div><br>
+    <div id="box2">Box2</div>
+     
+    
+
+</body>
+</html>

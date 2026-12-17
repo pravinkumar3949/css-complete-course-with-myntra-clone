@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition Property</title>
+    <style>
+        .dolor{
+            background-color: green;
+            border: 2px solid black;
+            border-radius: 5px;
+            transition-property: all;
+            transition-duration: 5s;
+            transition-timing-function: ease-in-out;
+            transition-delay: 3s;
+        }
+        .dolor:hover{
+            width: 50px;
+            height: 25px;
+            background-color: brown;
+        }
+        .class:active{
+            background-color: rgb(189, 167, 107);
+        }
+    </style>
+</head>
+<body>
+    <button class="dolor">Button</button>
+</body>
+</html>

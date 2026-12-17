@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css Transform</title>
+    <style>
+        .box{
+           width: 45px;
+           height: 45px;
+           background-color: cornflowerblue;
+           border: 2px solid black;
+           margin: 20px;
+
+        }
+
+        #box1{
+            transition: all .5s ease-in;
+        }
+        #box1:hover{
+            transform: rotate(45deg);
+        }
+       #box2{
+         transition: all 2s ease-in;
+
+        }
+        #box2:hover{
+            transform: scale(.5);
+        }
+        #box3{
+         transition: all 2s ease-in;
+
+        }
+        #box3:hover{
+            transform: translate(25px) 
+        }
+        #box4{
+         transition: all 2s ease-in;
+
+        }
+        #box4:hover{
+            transform: skew(45deg) 
+        }
+    </style>
+
+</head>
+<body>
+    <div id="box1" class="box">Box1</div>
+    <div id="box2"class="box">Box2</div>
+    <div id="box3"class="box">Box3</div>
+    <div id="box4"class="box">Box4</div>
+</body>
+</html>
